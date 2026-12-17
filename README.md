@@ -1,4 +1,4 @@
-# Páginas legales de «Repetidas TCAE Madrid»
+# Páginas legales de «TCAE Madrid: Exámenes Previos»
 
 Privacidad, términos y soporte de la app, publicados con GitHub Pages: https://jfloresfontdev.github.io/tcae-madrid-legal/
 
